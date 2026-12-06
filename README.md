@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**igorl1411/igorl1411** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd-year student of Mathematical Modelling and Data Analysis at University of Gdańsk.
 
-Here are some ideas to get you started:
+**My better projects:**
+- Gdańsk apartment prices — scraped OLX listings myself, built a regression
+  model and a small Streamlit price calculator.
+- Insurance pricing — started with plain OLS, it struggled with expensive
+  claims, so I ended up with a Gamma GLM.
+- Customer churn — random forest + moving the decision threshold so fewer
+  leaving customers slip through.
+- Ames housing — my linear regression beat my neural network, which taught
+  me more than the network did.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mostly Python, some R and SQL.
