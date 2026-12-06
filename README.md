@@ -12,4 +12,4 @@
 - Ames housing — my linear regression beat my neural network, which taught
   me more than the network did.
 
-Mostly Python, some R and SQL.
+My tools? Mostly Python, some R and SQL.
