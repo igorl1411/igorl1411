@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi everyone
 
 3rd-year student of Mathematical Modelling and Data Analysis at University of Gdańsk.
 
